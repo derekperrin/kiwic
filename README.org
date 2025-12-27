@@ -1,0 +1,2 @@
+#+title: Kiwic: A Computer Algebra System
+This project is a computer algebra system (CAS) written in Python. I've started this project to learn more about how CASes work. The goal is to eventually rewrite this in Rust.
