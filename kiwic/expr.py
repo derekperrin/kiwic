@@ -17,7 +17,7 @@ class Var(Expr):
 
 @dataclass(frozen=True)
 class Number(Expr):
-    value: float
+    value: int
 
     def __str__(self) -> str:
         return str(self.value)
